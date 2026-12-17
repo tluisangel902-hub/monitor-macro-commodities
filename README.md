@@ -21,4 +21,4 @@ Dashboard interactivo en Excel con extracción automatizada en Python para el se
 3. Abrir `Monitor_Macro_Dashboard.xlsx` e ir a **Datos > Actualizar todo**.
 
 ## Vista previa del dashboard
-![Vista previa del Monitor Macroeconómico](dashboard.png)
+![Vista previa del Monitor Macroeconómico](Dashboard.png)
